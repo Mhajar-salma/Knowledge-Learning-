@@ -1,0 +1,6 @@
+{
+  "source": { "include": ["src"], "includePattern": "\\.js$" },
+  "opts": { "destination": "../docs/code", "recurse": true, "readme": "../README.md" },
+  "plugins": ["plugins/markdown"],
+  "templates": { "cleverLinks": true }
+}

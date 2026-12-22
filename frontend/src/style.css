@@ -1,0 +1,42 @@
+/* Graphic identity from the brief: Comic Sans MS + colour palette. */
+:root {
+  --bg: #f1f8fc;
+  --primary: #0074c7;
+  --primary-dark: #00497c;
+  --text: #384050;
+  --accent-red: #cd2c2e;   /* accent only, used sparingly */
+  --accent-green: #82b864; /* accent only, used sparingly */
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Comic Sans MS", "Comic Sans", cursive;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+}
+a { color: var(--primary); }
+main { max-width: 960px; margin: 0 auto; padding: 24px 16px 64px; }
+h1, h2, h3 { color: var(--primary-dark); }
+.card { background: #fff; border-radius: 10px; padding: 16px 20px; margin-bottom: 16px; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+.btn { display: inline-block; border: 0; border-radius: 6px; padding: 8px 14px; font: inherit; cursor: pointer;
+  background: var(--primary); color: #fff; text-decoration: none; }
+.btn:hover { background: var(--primary-dark); }
+.btn.secondary { background: #fff; color: var(--primary); border: 1px solid var(--primary); }
+.btn.danger { background: var(--accent-red); }
+.btn:disabled { opacity: .5; cursor: not-allowed; }
+.row { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; justify-content: space-between; }
+.badge { display: inline-block; font-size: .8em; padding: 2px 8px; border-radius: 10px; background: var(--bg); }
+.badge.ok { background: var(--accent-green); color: #fff; }
+.price { font-weight: bold; color: var(--primary-dark); }
+form.stack { display: flex; flex-direction: column; gap: 10px; max-width: 420px; }
+label { display: flex; flex-direction: column; font-size: .95em; }
+input, select, textarea { font: inherit; padding: 8px; border: 1px solid #b8c4d0; border-radius: 6px; }
+.alert { padding: 10px 14px; border-radius: 6px; margin-bottom: 12px; background: #fff; border-left: 4px solid var(--primary); }
+.alert.error { border-left-color: var(--accent-red); }
+.alert.success { border-left-color: var(--accent-green); }
+table { width: 100%; border-collapse: collapse; background: #fff; }
+th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid #e3e9ef; font-size: .9em; vertical-align: top; }
+.muted { color: #6b7585; font-size: .9em; }
+.video { aspect-ratio: 16/9; background: var(--primary-dark); color: #fff; display: flex; align-items: center;
+  justify-content: center; border-radius: 10px; margin: 16px 0; }
